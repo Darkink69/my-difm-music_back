@@ -1,0 +1,658 @@
+[
+  {
+    "uidTrack": 855724,
+    "titleExecutorFull": "Егор Егоров",
+    "titleTrack": "Я танцую",
+    "coverOriginal": "/202407/30/bf61cef2156592486d2644c58e3df874.jpg",
+    "audiofile": "/202407/30/e9f23ad838e58f90ba255b5d1fb4b076.mp3",
+    "duration": 180,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702029,
+    "titleExecutorFull": "Тоня Володина",
+    "titleTrack": "Не Высыпаюсь",
+    "coverOriginal": "/202002/07/65d27fcb94333a4af2f771c4a6722d94.jpeg",
+    "audiofile": "/202002/07/53476c67e9ba061acba5f2fe50d83bca.mp3",
+    "duration": 147,
+    "albumTitle": "Не Высыпаюсь",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 771863,
+    "titleExecutorFull": "Кирилл Александров",
+    "titleTrack": "Без вариантов",
+    "coverOriginal": "/202102/05/eeeec50cf138ef4781b85f18300938c6.jpeg",
+    "audiofile": "/202102/05/2742473c43c0cc082b0da3f7ab9aee5c.mp3",
+    "duration": 196,
+    "albumTitle": "Без вариантов",
+    "year": "2021",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 791798,
+    "titleExecutorFull": "After School",
+    "titleTrack": "Веснушка",
+    "coverOriginal": "/202109/36/d3d182eb9af4997c94d5f33933ffa736.jpg",
+    "audiofile": "/202109/36/6df111c7e173db5061bccc434acd84a2.mp3",
+    "duration": 155,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701939,
+    "titleExecutorFull": "Juanse Laverde",
+    "titleTrack": "Esperame",
+    "coverOriginal": "/202002/07/01b53d6d931a7018ce6c9db0aad844e8.jpeg",
+    "audiofile": "/202002/07/9edad3517b34092e3cb5e46b1efaea2a.mp3",
+    "duration": 183,
+    "albumTitle": "Esperame",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845459,
+    "titleExecutorFull": "Дарина Козлова",
+    "titleTrack": "Прятки",
+    "coverOriginal": "/202305/19/e743ab91e8f99067c57b4dbdb0c806de.jpeg",
+    "audiofile": "/202305/19/459e2609f82981934ef9aa994526c950.mp3",
+    "duration": 159,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 844709,
+    "titleExecutorFull": "Дима Ли-Чан-Лин",
+    "titleTrack": "Привет, девчонка",
+    "coverOriginal": "/202304/17/d997cdf0e66b4d36d546501dcd797483.jpeg",
+    "audiofile": "/202304/17/a92033c43b0925243a53a3cb63f4c67a.mp3",
+    "duration": 238,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701948,
+    "titleExecutorFull": "KISSLOROD",
+    "titleTrack": "Кайфовый",
+    "coverOriginal": "/202002/07/9d256d8aa36c3986e648c152559366f2.jpeg",
+    "audiofile": "/202002/07/5478fa81670c86615ed31c265da0cd47.mp3",
+    "duration": 173,
+    "albumTitle": "Кайфовый",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 810879,
+    "titleExecutorFull": "София Мешкова",
+    "titleTrack": "Dance Dance",
+    "coverOriginal": "/202203/11/0a999ccbdf5fa4ff53479c7889200e34.jpeg",
+    "audiofile": "/202203/11/d8bdd93e88df5e4537f36ebb106589ac.mp3",
+    "duration": 187,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 772773,
+    "titleExecutorFull": "Сергей Филин & Вероника Литовченко",
+    "titleTrack": "В трендах Тик Тока",
+    "coverOriginal": "/202102/06/2fca9ebe8f3ba331e8017e8ecf50fbf3.jpeg",
+    "audiofile": "/202102/06/11e2c2e14ce9b519b6216496d269ae51.mp3",
+    "duration": 175,
+    "albumTitle": "В трендах Тик Тока",
+    "year": "2020",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 813954,
+    "titleExecutorFull": "Михаил Давидовский",
+    "titleTrack": "Амба-Кадамба",
+    "coverOriginal": "/202204/14/4e42a0f7e157acf0df2d86ed91860e82.jpg",
+    "audiofile": "/202204/14/e62805f8f6d839003103e82824b1ea5e.mp3",
+    "duration": 125,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701936,
+    "titleExecutorFull": "Dj Rodikoff",
+    "titleTrack": "Я Не Шмакодявка",
+    "coverOriginal": "/202002/07/7c0ad4a2f262c4d1c8f0753e857fde8c.png",
+    "audiofile": "/202002/07/bde3bbd841a0ae415c1d5076349b2c5c.mp3",
+    "duration": 215,
+    "albumTitle": "Летняя Атака Pop 2007",
+    "year": "2007",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845271,
+    "titleExecutorFull": "KINDERSTAR",
+    "titleTrack": "Танцевашка",
+    "coverOriginal": "/202305/20/696e3dfcc5d41823cebd1518b6827c46.jpg",
+    "audiofile": "/202305/19/b691e8bd8b37f6cec4115eccdf97a6e1.mp3",
+    "duration": 145,
+    "albumTitle": "Любимые песни к юбилею",
+    "year": "29 декабря 2023",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702007,
+    "titleExecutorFull": "Детский Хор «Великан»",
+    "titleTrack": "Красный Валерка",
+    "coverOriginal": "/201910/41/83376e6db79e00a236e1a79fcc9d3b2d.jpeg",
+    "audiofile": "/202002/07/01a0bef52c916aa908368ce52bc6e2e4.mp3",
+    "duration": 173,
+    "albumTitle": "Детские песни",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 797259,
+    "titleExecutorFull": "Максим Хрулев",
+    "titleTrack": "Ветер",
+    "coverOriginal": "/202110/43/caa34f60ca728d0b64b2b67dff7ad872.jpg",
+    "audiofile": "/202110/43/77d1db2c75e03278af4b301a358fad18.mp3",
+    "duration": 157,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701995,
+    "titleExecutorFull": "Георгий Долголенко",
+    "titleTrack": "Танцуй",
+    "coverOriginal": "/202002/07/9e6c9cbc0c46b3df3c6d3ee31ab312dc.jpeg",
+    "audiofile": "/202002/07/786b5ad4d4500b5d2818805185122938.mp3",
+    "duration": 212,
+    "albumTitle": "Танцуй",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 843132,
+    "titleExecutorFull": "Лиза Глебова",
+    "titleTrack": "На Единороге",
+    "coverOriginal": "/202211/45/ee86c7094dd444129a4907d6d0f9b5f6.jpg",
+    "audiofile": "/202211/45/b5c931325cdb5fec94faa302665d3ca8.mp3",
+    "duration": 124,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 843298,
+    "titleExecutorFull": "Арина Заболотник",
+    "titleTrack": "Disco Dance",
+    "coverOriginal": "/202212/49/668b5bcf6f7d79073ff893adaa0419ac.jpg",
+    "audiofile": "/202212/49/d67dac6a1485b56bd40be70605c37b0a.mp3",
+    "duration": 176,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701956,
+    "titleExecutorFull": "Lemonade",
+    "titleTrack": "Раскачиваем Лето",
+    "coverOriginal": "/202002/07/79161f4049a9c7f6516cd233efb49c28.jpeg",
+    "audiofile": "/202002/07/a3b0c8230af3fa17d3de0be3ebbcccb7.mp3",
+    "duration": 198,
+    "albumTitle": "Раскачиваем Лето",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702009,
+    "titleExecutorFull": "Детский Хор «Великан»",
+    "titleTrack": "Танцуй Со Мной",
+    "coverOriginal": "/201910/41/83376e6db79e00a236e1a79fcc9d3b2d.jpeg",
+    "audiofile": "/202002/07/573e277be657807a92bb74c104d0e576.mp3",
+    "duration": 210,
+    "albumTitle": "Детские песни",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 799353,
+    "titleExecutorFull": "Алёна Максимова",
+    "titleTrack": "Наблюдательная",
+    "coverOriginal": "/202111/45/404b50369fb083edac23ab323eeadb2a.jpg",
+    "audiofile": "/202111/45/002f2577184e30384860fba8e316e0ac.mp3",
+    "duration": 214,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 770726,
+    "titleExecutorFull": "LIsaasIA",
+    "titleTrack": "Ла ла ла",
+    "coverOriginal": "/202101/03/34036f23ba0a9df485301ef2a090bc9e.jpeg",
+    "audiofile": "/202101/03/6346b29d0c4d68e8c18c18dcc11b165a.mp3",
+    "duration": 134,
+    "albumTitle": "Ла ла ла",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 807009,
+    "titleExecutorFull": "Лилия Королева",
+    "titleTrack": "Зажигайка",
+    "coverOriginal": "/202201/04/898c368df7645c8e75cc69d09dae6f46.jpeg",
+    "audiofile": "/202201/04/36c51e2c2851cc51e7b0dc3ba4c6a2a8.mp3",
+    "duration": 124,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701987,
+    "titleExecutorFull": "Вероника Коваленко",
+    "titleTrack": "По Пятницам",
+    "coverOriginal": "/202107/27/f453b25319f2595f9d6c7f17891128a4.jpg",
+    "audiofile": "/202002/07/82121331cdb692058707c9859dd84f3b.mp3",
+    "duration": 168,
+    "albumTitle": "По Пятницам",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845807,
+    "titleExecutorFull": "Волшебники Двора",
+    "titleTrack": "Небояшка",
+    "coverOriginal": "/202306/24/7ca5b12ed57cd810c70f51d29a7ea768.jpg",
+    "audiofile": "/202306/24/eac8bfcd5e8083fb14edb50d24ef38fd.mp3",
+    "duration": 171,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 758294,
+    "titleExecutorFull": "Rombi & Bombi",
+    "titleTrack": "Rom Bim Bom",
+    "coverOriginal": "/202009/40/ef9da16739efa570ea57509d432295bd.jpeg",
+    "audiofile": "/202009/40/4b9453b49cd7c70cced014048e90e28c.mp3",
+    "duration": 144,
+    "albumTitle": "Rom Bim Bom",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 819786,
+    "titleExecutorFull": "Группа 505",
+    "titleTrack": "Загадаю",
+    "coverOriginal": "/202205/19/5d0b429a46cf6ac451d32a8cdeebf818.jpg",
+    "audiofile": "/202205/19/d1f338919a7b52a87009aa85bba16cca.mp3",
+    "duration": 163,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702025,
+    "titleExecutorFull": "Рома Жуков, Джинсовые Мальчики, Полина и Никита Жуковы",
+    "titleTrack": "Папа Рома (PaPa Andy Remix)",
+    "coverOriginal": "/202002/07/688e6a507d83fe469451313304c60388.jpeg",
+    "audiofile": "/202002/07/eeabc0782ab49dfd57fb604a43e28d49.mp3",
+    "duration": 297,
+    "albumTitle": "Папа Рома",
+    "year": "2014",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702034,
+    "titleExecutorFull": "Яна Горная feat. Саша Минёнок",
+    "titleTrack": "Две Стороны",
+    "coverOriginal": "/202002/07/35b766e83c29878c4d8c9d1bfd738bb3.png",
+    "audiofile": "/202002/07/1e985cd7b86ef234672cd929703bb9ad.mp3",
+    "duration": 210,
+    "albumTitle": "Две Стороны",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 772400,
+    "titleExecutorFull": "Ангелина Сосновская",
+    "titleTrack": "На танцполе",
+    "coverOriginal": "/202102/05/902e611e051125c6f2d03882edff1642.jpeg",
+    "audiofile": "/202102/05/76d24e2ea659b5d2ba81fa83425fdd61.mp3",
+    "duration": 208,
+    "albumTitle": "На танцполе",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 843165,
+    "titleExecutorFull": "Детский Хор «Великан»",
+    "titleTrack": "Симпл-Димпл",
+    "coverOriginal": "/202211/47/716d6d64e563271b72473a64390f747c.jpg",
+    "audiofile": "/202211/46/55a1c91ef743da67b4cebf247eede342.mp3",
+    "duration": 167,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 843240,
+    "titleExecutorFull": "Стильняшки",
+    "titleTrack": "Отважные",
+    "coverOriginal": "/202211/47/b84d3bea6ff7f60b6c5f31086ff6bcfc.jpg",
+    "audiofile": "/202211/47/24b802c814c1cd92daf8b8e2cbe91a1f.mp3",
+    "duration": 202,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701977,
+    "titleExecutorFull": "Youngsters feat. EQ",
+    "titleTrack": "Zmrun",
+    "coverOriginal": "/202009/37/ceb828756b30baa41d447c750852d922.jpg",
+    "audiofile": "/202002/07/a930224b70dad9480fa6293f91f687b4.mp3",
+    "duration": 185,
+    "albumTitle": "Zmrun",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 849267,
+    "titleExecutorFull": "Катя Годицкая",
+    "titleTrack": "Лучший день",
+    "coverOriginal": "/202311/46/743ac5777e7861f3f627ec2ea409c753.png",
+    "audiofile": "/202311/46/094b209e109f7925320908e211176acd.mp3",
+    "duration": 173,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845563,
+    "titleExecutorFull": "Алиса Буслова & Таисия Скоморохова",
+    "titleTrack": "Как ни крути",
+    "coverOriginal": "/202306/22/f24f3a8e3839adc93e6c38ce4226b3c7.jpeg",
+    "audiofile": "/202306/22/4fa454b58aa4442f557667f74cdab8f0.mp3",
+    "duration": 142,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701958,
+    "titleExecutorFull": "LinAir",
+    "titleTrack": "Я Ждать Тебя Устала",
+    "coverOriginal": "/202002/07/846e72a3414375520ea0ea001c7f9cc4.jpeg",
+    "audiofile": "/202002/07/72188fb9b1ae27ecf749ea14f1a07c60.mp3",
+    "duration": 178,
+    "albumTitle": "Я Ждать Тебя Устала",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 811977,
+    "titleExecutorFull": "Дарья Зеленина",
+    "titleTrack": "Одевайся В Счастье",
+    "coverOriginal": "/202203/12/18a7e1fc87496eb610bf235e4f5777f1.png",
+    "audiofile": "/202203/12/a18007a902ff6d972c685f8efb22aa27.mp3",
+    "duration": 158,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701974,
+    "titleExecutorFull": "Youngsters",
+    "titleTrack": "Вye-bye",
+    "coverOriginal": "/202010/42/a97ba2365c65fa035e77edc7744e44ab.jpg",
+    "audiofile": "/202002/07/17450fa352aca23e80ad473a5937fadd.mp3",
+    "duration": 191,
+    "albumTitle": "Вye-bye",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701997,
+    "titleExecutorFull": "Даяна Кириллова",
+    "titleTrack": "Мечтай",
+    "coverOriginal": "/202002/07/bf7b5ff8255193e0a2c3c9dea1927b9e.jpeg",
+    "audiofile": "/202002/07/e2008dc3a629bff10b30557a864ca448.mp3",
+    "duration": 158,
+    "albumTitle": "Мечтай",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 684577,
+    "titleExecutorFull": "Детский Хор «Великан»",
+    "titleTrack": "До-Ре-Ми",
+    "coverOriginal": "/201910/41/83376e6db79e00a236e1a79fcc9d3b2d.jpeg",
+    "audiofile": "/201910/41/a50f761d68bd142fc69069c26ad7b748.mp3",
+    "duration": 194,
+    "albumTitle": "Детские песни",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 807010,
+    "titleExecutorFull": "Авраам Руссо & Мими",
+    "titleTrack": "Бомба",
+    "coverOriginal": "/202201/04/e2717eed23c20ee6fb4c5c1b22e7e9b2.jpeg",
+    "audiofile": "/202201/04/edaf8b1459df9f860728935091a32727.mp3",
+    "duration": 171,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701981,
+    "titleExecutorFull": "Александр Филин",
+    "titleTrack": "LOVE",
+    "coverOriginal": "/202002/07/60d61eaf622a8b4b3a58d4aed8e7d2cb.jpeg",
+    "audiofile": "/202002/07/0394677d785b05f90e219301a76003ce.mp3",
+    "duration": 168,
+    "albumTitle": "LOVE",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845519,
+    "titleExecutorFull": "Без Игрушек",
+    "titleTrack": "Мама, я стала взрослее",
+    "coverOriginal": "/202305/20/725d5fa276ab8fef53bc0672d321a043.jpeg",
+    "audiofile": "/202305/20/e3e973dccfba0c5141c5d93acda2b294.mp3",
+    "duration": 149,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 764006,
+    "titleExecutorFull": "DJ Зая",
+    "titleTrack": "Динь-дон",
+    "coverOriginal": "/202011/47/493bf182d41b2c7f426e4906f9519f02.jpeg",
+    "audiofile": "/202011/47/77dc5ef4e11a2895bba6cdf9a6bd1de8.mp3",
+    "duration": 188,
+    "albumTitle": "Динь-дон",
+    "year": "2020",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 806619,
+    "titleExecutorFull": "Елизавета и Стефания Масленниковы",
+    "titleTrack": "Па-па, Потанцуем!",
+    "coverOriginal": "/202201/03/d3d88a022bc8d2b6ecb03b7d46298260.jpg",
+    "audiofile": "/202201/03/adc8725339dab5c82b157827f56fa6bf.mp3",
+    "duration": 208,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 795410,
+    "titleExecutorFull": "София Берг",
+    "titleTrack": "Калинка Малинка",
+    "coverOriginal": "/202110/40/26f2204a2b7a6660a4cdcb22abd60531.jpg",
+    "audiofile": "/202110/40/fdafed953e98ceea25b9458aa05cb4e7.mp3",
+    "duration": 114,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702018,
+    "titleExecutorFull": "Кирилл Скрипник",
+    "titleTrack": "В Лофте",
+    "coverOriginal": "/202002/07/373f1a2959d617367bdff50320aa477a.jpeg",
+    "audiofile": "/202002/07/79ff3e2e82971177afbb7ec080d8e713.mp3",
+    "duration": 185,
+    "albumTitle": "В Лофте",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701967,
+    "titleExecutorFull": "Youngsters",
+    "titleTrack": "Rombo",
+    "coverOriginal": "/202009/37/47ca9f9367c7b7a40e8801a75847677d.jpg",
+    "audiofile": "/202002/07/a3a0a1848978e8cc6f952ab505edc501.mp3",
+    "duration": 179,
+    "albumTitle": "Rombo",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 819785,
+    "titleExecutorFull": "Без Игрушек",
+    "titleTrack": "Симба",
+    "coverOriginal": "/202205/19/1d535a5bcbb91caf63c635858cca357d.jpeg",
+    "audiofile": "/202205/19/2beca5e2e86880711e6f10cf631e8a89.mp3",
+    "duration": 159,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 827343,
+    "titleExecutorFull": "Милана Star",
+    "titleTrack": "Обнимашки",
+    "coverOriginal": "/202206/25/510785d02256c4228fae5e9f2d5d0cb0.jpg",
+    "audiofile": "/202206/25/d21c3aa3a9385b40516022e5d4212873.mp3",
+    "duration": 149,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 800564,
+    "titleExecutorFull": "Валерия Припасникова & Даниэл Велиев",
+    "titleTrack": "Хит На Репит",
+    "coverOriginal": "/202111/47/feaa124b6db869f89c22a42254e07553.jpg",
+    "audiofile": "/202111/47/4062ba5128f452798ec4f0a97eeefcfd.mp3",
+    "duration": 183,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 813395,
+    "titleExecutorFull": "Группа «Барбарики»",
+    "titleTrack": "Happy Birthday",
+    "coverOriginal": "/202203/13/5cc822181a1da7fccb0b3fd729e9d720.png",
+    "audiofile": "/202203/13/fc0b1c9e323b84b731ad56fbff5dc33f.mp3",
+    "duration": 202,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701991,
+    "titleExecutorFull": "ГЕРОИ",
+    "titleTrack": "Километры (An D Club Mix)",
+    "coverOriginal": "/202002/07/081be9b24e228c31330f3f0089f9a81d.jpeg",
+    "audiofile": "/202002/07/ca8db870bb8ca4b333b6a00cad05dada.mp3",
+    "duration": 228,
+    "albumTitle": "Моё Маленькое Глупое Сердце",
+    "year": "2011",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 855723,
+    "titleExecutorFull": "Елизавета Кузнецова",
+    "titleTrack": "Русские яблочки",
+    "coverOriginal": "/202407/30/34ea64cf39a5e3788e9caec6ca15b96e.jpeg",
+    "audiofile": "/202407/30/7213296b481845ec479501b2edfcc441.mp3",
+    "duration": 178,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 795411,
+    "titleExecutorFull": "Милана Star",
+    "titleTrack": "Ми Ми Ми",
+    "coverOriginal": "/202110/40/062dc411cf24974f9762cfcc5e427b4a.jpg",
+    "audiofile": "/202110/40/d53b5761e3eb0b00c82c1771a9c13296.mp3",
+    "duration": 142,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 702014,
+    "titleExecutorFull": "Кирилл Скрипник",
+    "titleTrack": "Boom-Boom Dance",
+    "coverOriginal": "/202002/07/fcc118124c2f9274ac48c6bed99bf2f2.jpeg",
+    "audiofile": "/202002/07/cab31be60abe9deb64974b25edcfa742.mp3",
+    "duration": 200,
+    "albumTitle": "Boom-Boom Dance",
+    "year": "2014",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 843133,
+    "titleExecutorFull": "Жихарева Саша & Сафонова Аврора",
+    "titleTrack": "Подружки",
+    "coverOriginal": "/202302/09/b1f6d0f53de1df811db844c38d459753.jpg",
+    "audiofile": "/202211/45/3e7f54a9b6e376eca19d91ad0f95717b.mp3",
+    "duration": 178,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 796062,
+    "titleExecutorFull": "Никита Щавинский",
+    "titleTrack": "КрокоDенс",
+    "coverOriginal": "/202110/41/c56da1a1183d737cb3150a5b65372b75.jpg",
+    "audiofile": "/202110/41/496d50d3aff152a6acf26eccbb7b40e5.mp3",
+    "duration": 124,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 828554,
+    "titleExecutorFull": "D Billions",
+    "titleTrack": "Танец Банана",
+    "coverOriginal": "/202206/26/16ecc803381d0edb8c1334dc69588095.png",
+    "audiofile": "/202206/26/ca03aec2ab1d6a0492f0b348e6ee6a61.mp3",
+    "duration": 85,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 701982,
+    "titleExecutorFull": "Артём Скороль",
+    "titleTrack": "Улыбнись",
+    "coverOriginal": "/202002/07/9e3e1f780156c673ba2078946a5686a7.png",
+    "audiofile": "/202002/07/77f7fb1bef06eee280e3ca5c69d282fa.mp3",
+    "duration": 176,
+    "albumTitle": "Улыбнись",
+    "year": "",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 849263,
+    "titleExecutorFull": "Азбука Хит",
+    "titleTrack": "Зарядка",
+    "coverOriginal": "/201908/32/08e6e1ab256f6f609fd491dd48512f14.png",
+    "audiofile": "/202311/46/9f829656f9c65c9b40f40c58e2e866ab.mp3",
+    "duration": 185,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 839562,
+    "titleExecutorFull": "Наташа Потоцкая",
+    "titleTrack": "Танцевать",
+    "coverOriginal": "/202209/37/b90283c20bbca789346e32c6da1cfb56.jpg",
+    "audiofile": "/202209/37/8f0289999fe0f26a302ca3e67fdbb923.mp3",
+    "duration": 121,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845271,
+    "titleExecutorFull": "Kinderstar",
+    "titleTrack": "Танцевашка",
+    "coverOriginal": "/202305/20/696e3dfcc5d41823cebd1518b6827c46.jpg",
+    "audiofile": "/202305/19/b691e8bd8b37f6cec4115eccdf97a6e1.mp3",
+    "duration": 145,
+    "albumTitle": "Любимые песни к юбилею",
+    "year": "29 декабря 2023",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 874505,
+    "titleExecutorFull": "Дуняша Котенёва",
+    "titleTrack": "Крутая!",
+    "coverOriginal": "/202605/19/f1138bc8b6c6901449e9759279f41a98.jpeg",
+    "audiofile": "/202605/19/287d4424b5986114359b6ad2798eb2ad.mp3",
+    "duration": 147,
+    "albumTitle": "Крутая!",
+    "year": "2025",
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 819785,
+    "titleExecutorFull": "Без игрушек",
+    "titleTrack": "Симба",
+    "coverOriginal": "/202205/19/1d535a5bcbb91caf63c635858cca357d.jpeg",
+    "audiofile": "/202205/19/2beca5e2e86880711e6f10cf631e8a89.mp3",
+    "duration": 159,
+    "channelId": "331"
+  },
+  {
+    "uidTrack": 845519,
+    "titleExecutorFull": "Без игрушек",
+    "titleTrack": "Мама, я стала взрослее",
+    "coverOriginal": "/202305/20/725d5fa276ab8fef53bc0672d321a043.jpeg",
+    "audiofile": "/202305/20/e3e973dccfba0c5141c5d93acda2b294.mp3",
+    "duration": 149,
+    "channelId": "331"
+  }
+]
