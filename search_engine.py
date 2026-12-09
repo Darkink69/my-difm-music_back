@@ -4,9 +4,22 @@ import re
 import unicodedata
 from threading import Lock
 
+import requests
+
+# ---------- конфигурация ----------
 DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
 INDEX_DIR = os.path.join(DATA_DIR, "index")
 TOKENS_DIR = os.path.join(DATA_DIR, "tokens")
+
+# Базовый URL blob-storage, куда вынесены channels/*.json
+# Пример: https://7ohzxlmljkoepu1k.public.blob.vercel-storage.com
+CHANNELS_BASE_URL = os.environ.get(
+    "CHANNELS_BASE_URL",
+    "https://7ohzxlmljkoepu1k.public.blob.vercel-storage.com"
+).rstrip("/")
+
+# Таймаут HTTP-запроса к blob storage (сек)
+CHANNELS_HTTP_TIMEOUT = float(os.environ.get("CHANNELS_HTTP_TIMEOUT", "10"))
 
 
 # ---------- утилиты ----------
@@ -49,6 +62,7 @@ _lock = Lock()
 _index_cache: dict[str, list] = {}
 _token_cache: dict[str, dict] = {}
 _channel_cache: dict[str, dict] = {}
+_channel_failed: set[str] = set()   # чтобы не долбить blob повторно при 404/ошибке
 
 
 def _load_index_shard(key: str):
@@ -79,16 +93,35 @@ def _load_token_shard(key: str):
     return data
 
 
-def _load_channel(channel_id: str):
+def _load_channel(channel_id: str) -> dict:
+    """
+    Загружает {channelId}.json из Vercel Blob, индексирует по uidTrack.
+    Кэш в памяти процесса — повторные запросы к тому же каналу не ходят в сеть.
+    """
     with _lock:
         if channel_id in _channel_cache:
             return _channel_cache[channel_id]
-    path = os.path.join(DATA_DIR, "channels", f"{channel_id}.json")
-    by_id = {}
-    if os.path.exists(path):
-        with open(path, "r", encoding="utf-8") as f:
-            tracks = json.load(f)
-        by_id = {t.get("uidTrack"): t for t in tracks if isinstance(t, dict)}
+        if channel_id in _channel_failed:
+            return {}
+
+    url = f"{CHANNELS_BASE_URL}/channels/{channel_id}.json"
+    by_id: dict = {}
+    try:
+        resp = requests.get(url, timeout=CHANNELS_HTTP_TIMEOUT)
+        if resp.status_code == 200:
+            tracks = resp.json()
+            if isinstance(tracks, list):
+                by_id = {t.get("uidTrack"): t for t in tracks if isinstance(t, dict)}
+        else:
+            # 404 и прочее — запоминаем, чтобы не пытаться снова
+            with _lock:
+                _channel_failed.add(channel_id)
+            print(f"[channels] {channel_id}: HTTP {resp.status_code} ({url})")
+    except (requests.RequestException, ValueError) as e:
+        with _lock:
+            _channel_failed.add(channel_id)
+        print(f"[channels] {channel_id}: ошибка загрузки {url}: {e}")
+
     with _lock:
         _channel_cache[channel_id] = by_id
     return by_id
@@ -162,7 +195,6 @@ def search(query: str, limit: int = 20) -> list[dict]:
 
     results = sorted(seen.values(), key=sort_key)[:limit]
 
-    # Обогащаем полными данными
     out = []
     for rec in results:
         full = _get_full_track(rec)
