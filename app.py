@@ -6,7 +6,14 @@ import search_engine       # первая база
 import search_engine2      # вторая база
 
 app = Flask(__name__)
-CORS(app, origins=os.environ.get("CORS_ORIGINS", "*"))
+# CORS(app, origins=os.environ.get("CORS_ORIGINS", "*"))
+CORS(
+    app,
+    resources={r"/*": {"origins": "*"}},
+    allow_headers="*",
+    methods=["GET", "POST", "OPTIONS"],
+    supports_credentials=False,
+)
 
 
 def _parse_params():
